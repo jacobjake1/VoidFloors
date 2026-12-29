@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "horizontalportals",
+  "version": "${version}",
+  "name": "Horizontal Nether Portals",
+  "description": "Server-side horizontal Nether portals using end portal frames",
+  "authors": [
+    "jacobjake7"
+  ],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.jacobjake7.horizontalportals"
+    ]
+  },
+  "mixins": [
+    "horizontalportals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}

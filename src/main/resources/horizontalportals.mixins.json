@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.jacobjake7.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ShulkerOptimizeMixin",
+    "NetherPortalParticleMixin",
+    "EndGatewayAccessor",
+    "EndPortalTeleportMixin",
+    "ShulkerSoundMixin",
+    "Spawnpreventiomixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
