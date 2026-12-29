@@ -1,2 +1,0 @@
-Summary for /home/jake/servers/forever-world/mods/.old/HorizontalPortals-1.0-SNAPSHOT.jar
-Decompiled with CFR 0.152
